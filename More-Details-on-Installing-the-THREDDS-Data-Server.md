@@ -1,3 +1,6 @@
+####Special thanks to Roland (at NOAA PMEL) for providing this detailed THREDDS installation guide.
+
+###THREDDS Installation
 <p class="documentDescription">We use the THREDDS data server to provide some of the services LAS needs.  To make this all work you'll have to install TDS and integrate it with LAS.</p>
         
     
