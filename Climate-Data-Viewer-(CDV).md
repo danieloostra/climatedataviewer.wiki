@@ -7,7 +7,7 @@ The Climate Data Viewer (CDV) is a web server that can be configured to allow us
 The CDV can also be used to visualize other data, on other servers throughout the world. The CDV has been used by NOAA, NASA, and other governmental agencies to visualize data, providing an easy-to-use way to access geo-referenced scientific data. 
 
 ### **What can I do?**
-Recent developments have forced individual users to introduce the CDV (also known as the Live Access Server - LAS) into a mainstream crowd-sourced software package, to insure the safety of its’ use by current and future users.  
+Recent developments have forced individual users to introduce the CDV (also known as the Live Access Server - LAS) into a mainstream crowd-sourced software package, to insure the safety of its’ use by current and future users. What really needs to happen here is that you need to help make the **CDV bombproof**. If you have a background in securing Java based applications against attacks such as XSS, Command Injection, SQL-injection or related vulnerabilities, **please lend a hand in making this software as secure as you can. **
 
 ### **Who initially developed the CDV?**
 The Climate Data Viewer was originally developed by the dedicated staff at the PMEL – Pacific Marine Environmental Lab, with all credit going to them for the initial, current, and on-going development.  I’ve been in close contact with lead developer at PMEL, and we will share any concrete developments with the team at PMEL for evaluation and feedback.
